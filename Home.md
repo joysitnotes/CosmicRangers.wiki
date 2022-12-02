@@ -1,7 +1,7 @@
 # Space Game
 * Joyson Cardoso
 * Keegan de Gable
-*Mohammed MAt
+* Mohammed Matloob
 
 ## Description
 In this game the crab is moved around by the player in order to eat as all the worms whilst at the same time avoiding being eaten by the lobster.
