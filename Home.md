@@ -1,13 +1,13 @@
-# Space Game
+# Cosmic Rangers
 * Joyson Cardoso
-* Keegan de Gable
+* Keegan Desouza
 * Mohammed Matloob
 
 ## Description
-In this game the crab is moved around by the player in order to eat as all the worms whilst at the same time avoiding being eaten by the lobster.
+In this game the player shoots enemy ships to score and win, While trying to avoid getting shot by the enemy and loose.
 
 ## User Requirements
-1. The user can move the crab around in four directions.
+1. The player can move in two directions left and right.
 2. There are many worms waiting to be eaten.
 3. If the crab collides with a worm the worm is eaten and the players score increases.
 4. As the crab moves around their energy level decreases.  If it reaches less than 5% the crab dies.
