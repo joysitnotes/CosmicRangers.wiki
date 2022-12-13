@@ -26,7 +26,7 @@ In this game the player shoots enemy ships to score and win, While trying to avo
 | Pressing "A"| "A" pressed | Player sprite moves to left| Player sprite moved to left  | ok |
 | Pressing "D"| "D" pressed | Player sprite moves to right| Player sprite moved to right  | ok |
 | Pressing "space"| "space" pressed | Player sprite shoots a blue bullet| Player sprite shot a blue bullet | ok |
-| Pressing "The start button "| When "start button" is pressed the game should load and be playable | The "start button" when pressed loads the game and is playable.| Player sprite shot a blue bullet | ok |
+| Pressing "The start button "| When "start button" is pressed the game should load and be playable | The "start button" when pressed loads the game and is playable.| Wh | ok |
 | Pressing a all letter keys <br/> excluding "A" and "D"| Pressing all<br/> letter keys<br/> excluding "A" and "D" | No error or effect<br/> on game play|No error or effect<br/> on game play | ok |
 
 
