@@ -29,6 +29,11 @@ In this game the player shoots enemy ships to score and win, While trying to avo
 | Pressing The "Start button "|"Start Button" pressed |When "Start button" is pressed the game should load and be playable. | The "start button" when pressed loads the game and is playable.| ok |
 | Pressing The "Tutorial button "|"Tutorial Button" pressed |When "Tutorial button" is pressed the Tutorial page should load and Gameplay instruction should be available to view. | The "Tutorial button" when pressed loads the Tutorial page and the Gameplay instruction is available to view.| ok |
 | Pressing The "Back button "|"Back Button" pressed |When "Back button" is pressed the user is taken to the main menu from the tutorial page. | The "Back button" when pressed takes the user back to the main menu page from the tutorial page.| ok |
+| Pressing The "Exit button "|"Exit Button" pressed |When "Exit button" is pressed the user exits the game. | The "Exit button" when pressed makes the user exit the game.| ok |
+| Pressing The "Restart button "|"Restart Button" pressed |When "Restart button" is pressed the game should load and be playable. | The "Restart button" when pressed loads the game and is playable.| ok |
+| Pressing The "Restart button "|"Restart Button" pressed |When "Restart button" is pressed the game should load and be playable. | The "Restart button" when pressed loads the game and is playable.| ok |
+| When "Enemy shoots bullets "|When "Enemy shoots bullets" |When "Enemy shoots bullets" at hero lives deducts by 1. | When "Enemy shoot bullets" at hero lives deducted by 1.| ok |
+| When "Hero shoots bullets"|When "Hero shoots bullets" |When "Hero shoots bullets" at enemy the enemy gets destroyed. | When "Hero shoot bullets" at enemy they got destroyed.| ok |
 | Pressing a all letter keys <br/> excluding "A" and "D"| Pressing all<br/> letter keys<br/> excluding "A" and "D" | No error or effect<br/> on game play|No error or effect<br/> on game play | ok |
 
 
