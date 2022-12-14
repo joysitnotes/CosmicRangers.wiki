@@ -21,21 +21,21 @@ In this game the player shoots enemy ships to score and win, While trying to avo
 
 ### Black Box Tests on Game Play
 
-| Test  | Data  | Expected Result | Actual Result | Comment |
+| Test | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Pressing "A"| "A" pressed | Player sprite moves to left| Player sprite moved to left  | ok |
-| Pressing "D"| "D" pressed | Player sprite moves to right| Player sprite moved to right  | ok |
+| Pressing "A"| "A" pressed | Player sprite moves to left| Player sprite moved to left | ok |
+| Pressing "D"| "D" pressed | Player sprite moves to right| Player sprite moved to right | ok |
 | Pressing "space"| "space" pressed | Player sprite shoots a blue bullet| Player sprite shot a blue bullet | ok |
-| Pressing The "Start button "|"Start Button" pressed |When "Start button" is pressed the game should load and be playable. | The "start button" when pressed loads the game and is playable.| ok |
-| Pressing The "Tutorial button "|"Tutorial Button" pressed |When "Tutorial button" is pressed the Tutorial page should load and Gameplay instruction should be available to view. | The "Tutorial button" when pressed loads the Tutorial page and the Gameplay instruction is available to view.| ok |
-| Pressing The "Back button "|"Back Button" pressed |When "Back button" is pressed the user is taken to the main menu from the tutorial page. | The "Back button" when pressed takes the user back to the main menu page from the tutorial page.| ok |
-| Pressing The "Exit button "|"Exit Button" pressed |When "Exit button" is pressed the user exits the game. | The "Exit button" when pressed makes the user exit the game.| ok |
-| Pressing The "Restart button "|"Restart Button" pressed |When "Restart button" is pressed the game should load and be playable. | The "Restart button" when pressed loads the game and is playable.| ok |
-| Pressing The "Restart button "|"Restart Button" pressed |When "Restart button" is pressed the game should load and be playable. | The "Restart button" when pressed loads the game and is playable.| ok |
-| When "Enemy shoots bullets "|When "Enemy shoots bullets" |When "Enemy shoots bullets" at hero lives deducts by 1. | When "Enemy shoot bullets" at hero lives deducted by 1.| ok |
-| When "Hero shoots bullets "|When "Hero shoots bullets" |When "Hero shoots bullets" at enemy the enemy gets destroyed and collectable counter should increase by 5 points. | When "Hero shoot bullets" at enemy they enemy got destroyed and collectable counter increased by 5 points.| ok |
-| When game starts counter loads with lives and collectable |When game starts counter loads with lives and collectable |When game starts lives counter loads by 10 and collectable counter loads by 0.|When game started the lives counter loaded as 10 and collectable counter loaded as 0.| ok |
-| Pressing a all letter keys <br/> excluding "A" and "D"| Pressing all<br/> letter keys<br/> excluding "A" and "D" | No error or effect<br/> on game play|No error or effect<br/> on game play | ok |
+| Pressing The "Start button "|"Start Button" pressed |When "Start button" is pressed the game should load and be playable. | The "Start button" when pressed loaded the game and was playable. | ok |
+| Pressing The "Tutorial button "|"Tutorial Button" pressed |When "Tutorial button" is pressed the Tutorial page should load and Gameplay instruction should be available to view. | The "Tutorial button" when pressed loaded the Tutorial page and the Gameplay instruction was available to view. | ok |
+| Pressing The "Back button "|"Back Button" pressed |When "Back button" is pressed the user is taken to the main menu from the tutorial page. | The "Back button" when pressed took the user back to the main menu page from the tutorial page. | ok |
+| Pressing The "Exit button "|"Exit Button" pressed |When "Exit button" is pressed the user exits the game. | The "Exit button" when pressed made the user exit the game. | ok |
+| Pressing The "Restart button "|"Restart Button" pressed |When "Restart button" is pressed the game should load and be playable. | The "Restart button" when pressed loaded the game and was playable. | ok |
+| When "Enemy shoots bullets " hero lives deducts |When "Enemy shoots bullets" hero lives deducts |When "Enemy shoots bullets" at hero lives deducts by 1. | When "Enemy shoot bullets" at hero lives deducted by 1. | ok |
+| When "Hero shoots bullets " enemy get destroyed |When "Hero shoots bullets" enemy get destroyed |When "Hero shoots bullets" at enemy the enemy gets destroyed and collectable counter should increase by 5 points. | When "Hero shoot bullets" at enemy they enemy got destroyed and collectable counter increased by 5 points. | ok |
+| When game starts counter loads with lives and collectable |When game starts counter loads with lives and collectable |When game starts lives counter loads by 10 and collectable counter loads by 0. |When game started the lives counter loaded as 10 and collectable counter loaded as 0.| ok |
+| Pressing a all-letter keys <br/> excluding "A" and "D"| Pressing all<br/> letter keys<br/> excluding "A" and "D" | No error or effect<br/> on game play |No error or effect<br/> on game play | ok |
+
 
 
 ## Evaluation
