@@ -33,7 +33,8 @@ In this game the player shoots enemy ships to score and win, While trying to avo
 | Pressing The "Restart button "|"Restart Button" pressed |When "Restart button" is pressed the game should load and be playable. | The "Restart button" when pressed loads the game and is playable.| ok |
 | Pressing The "Restart button "|"Restart Button" pressed |When "Restart button" is pressed the game should load and be playable. | The "Restart button" when pressed loads the game and is playable.| ok |
 | When "Enemy shoots bullets "|When "Enemy shoots bullets" |When "Enemy shoots bullets" at hero lives deducts by 1. | When "Enemy shoot bullets" at hero lives deducted by 1.| ok |
-| When "Hero shoots bullets"|When "Hero shoots bullets" |When "Hero shoots bullets" at enemy the enemy gets destroyed. | When "Hero shoot bullets" at enemy they got destroyed.| ok |
+| When "Hero shoots bullets "|When "Hero shoots bullets" |When "Hero shoots bullets" at enemy the enemy gets destroyed and collectable counter should increase by 5 points. | When "Hero shoot bullets" at enemy they enemy got destroyed and collectable counter increased by 5 points.| ok |
+| When game starts counter loads with lives and collectable |When game starts counter loads with lives and collectable |When game starts lives counter loads by 10 and collectable counter loads by 0.|When game started the lives counter loaded as 10 and collectable counter loaded as 0.| ok |
 | Pressing a all letter keys <br/> excluding "A" and "D"| Pressing all<br/> letter keys<br/> excluding "A" and "D" | No error or effect<br/> on game play|No error or effect<br/> on game play | ok |
 
 
