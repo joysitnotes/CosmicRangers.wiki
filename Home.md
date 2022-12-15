@@ -1,4 +1,4 @@
-# Cosmic Rangers
+# Cosmic Ranger
 * Joyson Cardoso
 * Keegan De souza
 * Mohammed Matloob
