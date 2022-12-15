@@ -40,7 +40,7 @@ In this game the player shoots enemy ships to score and win, While trying to avo
 | Pressing The "Exit button"|"Exit Button" pressed |When "Exit button" is pressed the user exits the game. | The "Exit button" when pressed made the user exit the game. | ok |
 | Pressing The "Restart button"|"Restart Button" pressed |When "Restart button" is pressed the game should load and be playable. | The "Restart button" when pressed loaded the game and was playable. | ok |
 
-### Black Box Tests on Counter
+### Black Box Tests on Counters
 | Test | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | When game starts counter loads with lives and collectable |When game starts counter loads with lives and collectable |When game starts lives counter loads by 10 and collectable counter loads by 0. |When game started the lives counter loaded as 10 and collectable counter loaded as 0.| ok |
