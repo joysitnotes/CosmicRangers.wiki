@@ -52,5 +52,9 @@ In this game the player shoots enemy ships to score and win, While trying to avo
 ## Evaluation
 limitations or useful extensions that could be added to the application.
 
+
 - One of the improvements could be adding more levels.
-- 
+- Add enemies with increasing level of difficulty. e.g.Boss Enemy.
+- Create more obstacles to increase difficulty of the game.
+- Add collectables like coins and health regenarators to extend the game and make it more intresting.
+
