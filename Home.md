@@ -50,5 +50,7 @@ In this game the player shoots enemy ships to score and win, While trying to avo
 
 
 ## Evaluation
-limitations or useful extensions that could be added to the application
--One of the improvements could be adding more levels.
+limitations or useful extensions that could be added to the application.
+
+- One of the improvements could be adding more levels.
+- 
