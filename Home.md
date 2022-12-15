@@ -57,4 +57,5 @@ limitations or useful extensions that could be added to the application.
 - Add enemies with increasing level of difficulty. e.g.Boss Enemy.
 - Create more obstacles to increase difficulty of the game.
 - Add collectables like coins and health regenarators to extend the game and make it more intresting.
+- 
 
