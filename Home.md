@@ -26,8 +26,11 @@ In this game the player shoots enemy ships to score and win, While trying to avo
 | Pressing "A"| "A" pressed | Player sprite moves to left| Player sprite moved to left | ok |
 | Pressing "D"| "D" pressed | Player sprite moves to right| Player sprite moved to right | ok |
 | Pressing "space"| "space" pressed | Player sprite shoots a blue bullet| Player sprite shot a blue bullet | ok |
+| Pressing a all-letter keys <br/> excluding "A" and "D"| Pressing all<br/> letter keys<br/> excluding "A" and "D" | No error or effect<br/> on game play |No error or effect<br/> on game play | ok |
 
-### Black Box Tests on Game Play
+    
+
+### Black Box Tests on Buttons
 
 | Test | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
@@ -39,9 +42,8 @@ In this game the player shoots enemy ships to score and win, While trying to avo
 | When "Enemy shoots bullets" hero lives deducts |When "Enemy shoots bullets" hero lives deducts |When "Enemy shoots bullets" at hero lives deducts by 1. | When "Enemy shoot bullets" at hero lives deducted by 1. | ok |
 | When "Hero shoots bullets" enemy get destroyed |When "Hero shoots bullets" enemy get destroyed |When "Hero shoots bullets" at enemy the enemy gets destroyed and collectable counter should increase by 5 points. | When "Hero shoot bullets" at enemy they enemy got destroyed and collectable counter increased by 5 points. | ok |
 | When game starts counter loads with lives and collectable |When game starts counter loads with lives and collectable |When game starts lives counter loads by 10 and collectable counter loads by 0. |When game started the lives counter loaded as 10 and collectable counter loaded as 0.| ok |
-| Pressing a all-letter keys <br/> excluding "A" and "D"| Pressing all<br/> letter keys<br/> excluding "A" and "D" | No error or effect<br/> on game play |No error or effect<br/> on game play | ok |
-
 
 
 ## Evaluation
 limitations or useful extensions that could be added to the application
+-One of the improvements could be adding more levels.
