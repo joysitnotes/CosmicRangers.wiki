@@ -4,7 +4,7 @@
 * Mohammed Matloob
 
 ## Description
-In this game the player shoots enemy ships to score and win, While trying to avoid getting shot by the enemy and loose.
+The objective of Cosmic Ranger, is to advance across the galaxy and shoot down descending swarms of extra-terrestrials, intercepting their way to earth. To win the Cosmic battle, the main protagonist shoots to score and win, whilst avoiding getting shot by the oncoming enemies and admitting defeat. 
 
 ## User Requirements
 1. The player can move in two directions left and right.
