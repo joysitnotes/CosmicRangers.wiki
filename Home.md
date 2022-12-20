@@ -35,7 +35,6 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 |-------|-------|-----------------|
 | <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="250"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.3 Shows the Win/Loose page this page would appear either when the player has won the game or lost the game, furthermore this page would be holding two main functioning buttons the “Restart button” and the “Exit button”|
 | Enemy sprite | Enemy Bullet | Information| 
-|-------|-------|-----------------|
 | <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="250"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.3 Shows the Win/Loose page this page would appear either when the player has won the game or lost the game, furthermore this page would be holding two main functioning buttons the “Restart button” and the “Exit button”|
 
 ### Black Box Tests on Game Play
