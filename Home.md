@@ -21,7 +21,7 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 * Game Engine: Greenfoot
 
 ## Screenshots 
-<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="100"/>
+<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="250"/>
 
 ### Black Box Tests on Game Play
 
