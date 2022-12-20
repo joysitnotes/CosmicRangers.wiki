@@ -22,7 +22,7 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 
 ## Screenshots 
 <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="250"/><br/>
-This main menu page would allow users to start the game or view the tutorial page for instructions.
+This main menu page would allow users to start the game or view the <br/> tutorial page for instructions.
 <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/TutorialV2.png" width="250"/>
 
 
