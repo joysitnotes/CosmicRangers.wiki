@@ -10,8 +10,9 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 1. The player can move in two directions left and right.
 2. If the player gets shot by an enemy, The player loses a life.
 3. If the player shoots an enemy it destroys the enemy and the player score increases.
-4. The player has a set amount of lifes.
-5. If the player score increases by a certain amount the player wins.
+4. The player has a set amount of lives e.g.20-50
+5. If the player score increases by a certain amount the player wins e.g.50-100
+6. The game need to have a music feature that can be manually turned on and off.
 
 
 ## Proposed Development
@@ -52,9 +53,10 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 ## Evaluation
 limitations or useful extensions that could be added to the application.
 
-- One of the improvements could be adding more levels.
-- Add enemies with increasing level of difficulty. e.g.Boss Enemy.
-- Create more obstacles to increase difficulty of the game.
-- Add collectables like coins and health regenerators to extend the gameplay and make it more intresting for the player.
-- 
 
+- One of the improvements could be adding more levels, this will extend the time the player spends playing our game.
+- Add enemies with increasing level of difficulty. e.g., Boss Enemy.
+- Create more obstacles to increase difficulty of the game.
+- Add collectables like coins and health regenerators to extend the gameplay and make it more interesting for the player.
+- A feature that could be added is, allowing the player to choose their own sprite from a range of sprites for the main character from a selection screen.
+- Another feature that could be implemented is a screen that shows the player their top score or top scores of everyone.
