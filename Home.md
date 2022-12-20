@@ -21,9 +21,9 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 * Game Engine: Greenfoot
 
 ## Screenshots 
-＜img src="![]"(https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main%20menu%20page.png)" width="500" height="300"＞
-＜img src="![]"(https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Tutorial%20page.png)" width="500" height="300"＞
-＜img src="![]"(https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/WinLoose%20page.png)" width="500" height="300"＞
+＜img src="(https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main%20menu%20page.png)" width="500" height="300"＞
+＜img src="(https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Tutorial%20page.png)" width="500" height="300"＞
+＜img src="(https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/WinLoose%20page.png)" width="500" height="300"＞
 
 ### Black Box Tests on Game Play
 
