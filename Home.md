@@ -20,6 +20,13 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 * Programming Language: Java
 * Game Engine: Greenfoot
 
+## Screenshots 
+![](https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main%20menu%20page.png)
+This is the main menu page for our game 
+![](https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Tutorial%20page.png)
+This is the Tutorial page for the Cosmic Ranger game
+![](https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/WinLoose%20page.png)
+
 ### Black Box Tests on Game Play
 
 | Test | Data  | Expected Result | Actual Result | Comment |
@@ -47,11 +54,6 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 | When game starts counter loads with lives and collectable |When game starts counter loads with lives and collectable |When game starts lives counter loads by 10 and collectable counter loads by 0. |When game started the lives counter loaded as 10 and collectable counter loaded as 0.| ok |
 | When "Enemy shoots bullets" hero lives deducts |When "Enemy shoots bullets" hero lives deducts |When "Enemy shoots bullets" at hero lives deducts by 1. | When "Enemy shoot bullets" at hero lives deducted by 1. | ok |
 | When "Hero shoots bullets" enemy get destroyed |When "Hero shoots bullets" enemy get destroyed |When "Hero shoots bullets" at enemy the enemy gets destroyed and collectable counter should increase by 5 points. | When "Hero shoot bullets" at enemy they enemy got destroyed and collectable counter increased by 5 points. | ok |
-
-## Screenshots
-
-
-
 
 ## Evaluation
 limitations or useful extensions that could be added to the application.
