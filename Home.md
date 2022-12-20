@@ -22,9 +22,11 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 
 ## Screenshots 
 <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="250"/><br/>
-fig.1 Shows the main menu page this page would appear at the start of the game, and would hold two functioning buttons the “Start button” and the “tutorial button” <br/><br/>
+fig.1 Shows the main menu page this page would appear at the start of each game, and would hold two functioning buttons the “Start button” and the “tutorial button” <br/><br/>
 <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/TutorialV2.png" width="250"/><br/>
-fig.2 Shows the Tutorial page this page would appear at the start of the game as a button on the main menu page, this tutorial page would hold basic gameplay instructions” <br/><br/>
+fig.2 Shows the Tutorial page this page would appear at the start of each game as a button on the main menu page, this tutorial page would hold the basic gameplay instructions for cosmic Ranger” <br/><br/>
+<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/WinLooseV2.png" width="250"/><br/>
+fig.3 Shows the Win/Loose page this page would appear either when the player has won the game or lost the game, furthermore this page would be holding two main functioning buttons the “Restart button” and the “Exit button” <br/><br/>
 
 
 
