@@ -48,7 +48,7 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 | When "Enemy shoots bullets" hero lives deducts |When "Enemy shoots bullets" hero lives deducts |When "Enemy shoots bullets" at hero lives deducts by 1. | When "Enemy shoot bullets" at hero lives deducted by 1. | ok |
 | When "Hero shoots bullets" enemy get destroyed |When "Hero shoots bullets" enemy get destroyed |When "Hero shoots bullets" at enemy the enemy gets destroyed and collectable counter should increase by 5 points. | When "Hero shoot bullets" at enemy they enemy got destroyed and collectable counter increased by 5 points. | ok |
 
-![image](https://user-images.githubusercontent.com/104536877/208757510-7fedbe12-812d-4bdc-a29e-83cf13ddefe1.png)
+## Screenshots
 
 
 
