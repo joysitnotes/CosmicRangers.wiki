@@ -32,7 +32,7 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 <br/>
 
 ## Gameplay Sprites 
-| Sprites | Sprites| Information| 
+| Sprites| Information| 
 |-------|-------|-----------------|
 | Enemy sprite | Enemy Bullet | | 
 | <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="250"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.1 Shows the enemy sprite the antagonist of this gameplay and enemy bullet which would be used to destroy the hero in battle.|
