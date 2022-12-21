@@ -28,7 +28,7 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 | Tutorial Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/TutorialV2.png" width="750" height="350"/>|fig.2 Shows the Tutorial page this page would appear at the start of each game as a button on the main menu page, this tutorial page would hold the basic gameplay instructions for cosmic Ranger”.|
 | Main world Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/WinLooseV2.png" width="750" height="350"/>|fig.3 Shows the main world page this page would appear when the start button has been pressed at the main menu, and would include two functioning counter display the lives counter and the score counter both of this would trigger when the hero has shot the enemy or the enemy has shot the hero.|
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/WinLooseV2.png" width="750" height="350"/>|fig.3 Shows the main world page this page would appear when the start button has been pressed at the main menu, furthermore this page would hold two Counter display the lives counter and the score counter both of which would be triggered by events created by the enemy sprite(antagonist) and the hero sprite(protagonist).|
 | Win and Loose Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/WinLooseV2.png" width="750" height="350"/>|fig.4 Shows the Win/Loose page this page would appear either when the player has won the game or lost the game, furthermore this page would be holding two main functioning buttons the “Restart button” and the “Exit button”.|
 <br/>
