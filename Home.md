@@ -33,9 +33,9 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 ## Gameplay Sprites 
 | Enemy sprite | Enemy Bullet | Information| 
 |-------|-------|-----------------|
-| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="250"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.2 Shows the enemy sprite and bullet used in this game to create difficulty and force the protagnist to fight back.|
+| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="250"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.1 Shows the enemy sprite and bullet used to make the game challenging for the hero.|
 | Hero sprite | Hero Bullet | | 
-| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png"/> |fig.2 Shows the hero sprite and bullet used in this game to fight aginst the enemy.|
+| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png"/> |fig.2 Shows the hero sprite and bullet used against the enemy in battle.|
 
 ### Black Box Tests on Game Play
 
