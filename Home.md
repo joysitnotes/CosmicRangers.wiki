@@ -21,8 +21,9 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 * Game Engine: Greenfoot
 
 ## Gameplay Pages 
-| Main Menu Page | Information| 
+| Pages | Information| 
 |-------|-----------------|
+| Tutorial Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="350" height="250"/>|fig.1 Shows the main menu page this page would appear at the start of each game, and would hold two functioning buttons the “Start button” and the “tutorial button”.|
 | Tutorial Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/TutorialV2.png" width="250"/>|fig.2 Shows the Tutorial page this page would appear at the start of each game as a button on the main menu page, this tutorial page would hold the basic gameplay instructions for cosmic Ranger”.|
