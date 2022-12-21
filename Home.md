@@ -20,22 +20,22 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 * Programming Language: Java
 * Game Engine: Greenfoot
 
-## Screenshots 
+## Gameplay Pages 
 | Main Menu Page | Information| 
 |-------|-----------------|
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="250"/>|fig.1 Shows the main menu page this page would appear at the start of each game, and would hold two functioning buttons the “Start button” and the “tutorial button”|
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="250"/>|fig.1 Shows the main menu page this page would appear at the start of each game, and would hold two functioning buttons the “Start button” and the “tutorial button”.|
 | Tutorial Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/TutorialV2.png" width="250"/>|fig.2 Shows the Tutorial page this page would appear at the start of each game as a button on the main menu page, this tutorial page would hold the basic gameplay instructions for cosmic Ranger”|
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/TutorialV2.png" width="250"/>|fig.2 Shows the Tutorial page this page would appear at the start of each game as a button on the main menu page, this tutorial page would hold the basic gameplay instructions for cosmic Ranger”.|
 | Main Menu Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/WinLooseV2.png" width="250"/>|fig.3 Shows the Win/Loose page this page would appear either when the player has won the game or lost the game, furthermore this page would be holding two main functioning buttons the “Restart button” and the “Exit button”|
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/WinLooseV2.png" width="250"/>|fig.3 Shows the Win/Loose page this page would appear either when the player has won the game or lost the game, furthermore this page would be holding two main functioning buttons the “Restart button” and the “Exit button”.|
 <br/>
 
-
+## Gameplay Sprites 
 | Enemy sprite | Enemy Bullet | Information| 
 |-------|-------|-----------------|
-| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="250"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.1 Shows the Win/Loose page this page would appear either when the player has won the game or lost the game, furthermore this page would be holding two main functioning buttons the “Restart button” and the “Exit button”|
+| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="250"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.2 Shows the enemy sprite and bullet used in this game to create difficulty and force the protagnist to fight back.|
 | Hero sprite | Hero Bullet | | 
-| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png"/> |fig.2 Shows the Win/Loose page this page would appear either when the player has won the game or lost the game, furthermore this page would be holding two main functioning buttons the “Restart button” and the “Exit button”|
+| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png"/> |fig.2 Shows the hero sprite and bullet used in this game to fight aginst the enemy.|
 
 ### Black Box Tests on Game Play
 
