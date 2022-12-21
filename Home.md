@@ -23,7 +23,7 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 ## Gameplay Pages 
 | Pages | Information| 
 |-------|-----------------|
-| Tutorial Page | | 
+| Main menu Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="350" height="250"/>|fig.1 Shows the main menu page this page would appear at the start of each game, and would hold two functioning buttons the “Start button” and the “tutorial button”.|
 | Tutorial Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/TutorialV2.png" width="250"/>|fig.2 Shows the Tutorial page this page would appear at the start of each game as a button on the main menu page, this tutorial page would hold the basic gameplay instructions for cosmic Ranger”.|
@@ -32,8 +32,9 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 <br/>
 
 ## Gameplay Sprites 
-| Enemy sprite | Enemy Bullet | Information| 
+| Sprites | Sprites| Information| 
 |-------|-------|-----------------|
+| Enemy sprite | Enemy Bullet | | 
 | <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/EnemySprite.png" width="250"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Enemy%20Bullet.png" width="250"/> |fig.1 Shows the enemy sprite the antagonist of this gameplay and enemy bullet which would be used to destroy the hero in battle.|
 | Hero sprite | Hero Bullet | | 
 | <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png"/> |fig.2 Shows the hero sprite the protagonist of this gameplay and hero bullet which would be used to destroy the enemies in battle.|
