@@ -12,7 +12,7 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 3. If the player shoots an enemy it destroys the enemy and the player score increases.
 4. The player has a set amount of lives e.g.20-50
 5. If the player score increases by a certain amount the player wins e.g.50-100
-6. The game need to have a music feature that can be manually turned on and off.
+6. The game needs to have a music feature that can be manually turned on and off.
 
 
 ## Proposed Development
