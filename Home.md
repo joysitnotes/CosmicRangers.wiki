@@ -43,7 +43,7 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 | Hero sprite | Hero Bullet | | 
 | <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Hero%20Spaceship.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/HeroBullet.png"/> |fig.2 Shows the hero sprite the protagonist of this gameplay and hero bullet which would be used to destroy the enemies in battle.|
 | Play button | Pause button | | 
-| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/play.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/images/Pause.png"/> |fig.3 This sprite demonstrate the Background Music  play and pause Buttons.|
+| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/play.png" width="300" height="150"/>| <img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/images/Pause.png"width="300" height="150"/> |fig.3 This sprite demonstrate the Background Music  play and pause Buttons.|
 
 ### Black Box Tests on Game Play
 
