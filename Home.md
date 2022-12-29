@@ -4,15 +4,17 @@
 * Mohammed Matloob
 
 ## Description
-The objective of Cosmic Ranger, is to advance across the galaxy and shoot down descending swarms of extra-terrestrials, intercepting their way to earth. To win the Cosmic battle, the main protagonist has to shoot down oncoming enemies to score and win, whilst avoiding getting shot by the oncoming enemies and getting defeated. 
+Cosmic Ranger's mission is to advance across the cosmos and blast down swarms of descending alien life forms in order to block their path to Earth. The main character must shoot down advancing foes to score and win the Cosmic combat while avoiding being shot by the advancing foes and losing.
 
 ## User Requirements
-1. The player can move in two directions left and right.
-2. If the player gets shot by an enemy, The player loses a life.
-3. If the player shoots an enemy it destroys the enemy and the player score increases.
-4. The player has a set amount of lives e.g.20-50
-5. If the player score increases by a certain amount the player wins e.g.50-100
-6. The game needs to have a music feature that can be manually turned on and off.
+1.  The player has two directions to choose from: left and right.
+1. The player loses a life if they are shot by an opponent.
+1. The Player's score rises if they shot an enemy, who is then destroyed.
+1.  The player has a fixed number of lives, such as 20 to 50.
+1.  The player wins if their score improves by between fifty and one hundred points.
+1.  A feature of the Background music that the user can manually turn on by "Play Button" and off by "Pause Button"   
+
+
 
 
 ## Proposed Development
@@ -24,7 +26,7 @@ The objective of Cosmic Ranger, is to advance across the galaxy and shoot down d
 | Pages | Information| 
 |-------|-----------------|
 | Main menu Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="950" height="350"/>|fig.1 Shows the main menu page this page would appear at the start of each game, and would hold two functioning buttons the “Start button” and the “tutorial button”.|
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="950" height="350"/>|fig.1 displays the primary menu page. This page would show at the beginning of each game and would have two functional buttons: "Start" and "tutorial.".|
 | Tutorial Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Tutorial2.png" width="950" height="350"/>|fig.2 Shows the Tutorial page this page would appear at the start of each game as a button on the main menu page, this tutorial page would hold the basic gameplay instructions for cosmic Ranger”.|
 | Main world Page | | 
