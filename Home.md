@@ -28,13 +28,13 @@ Cosmic Ranger's mission is to advance across the cosmos and blast down swarms of
 | Main menu Page | | 
 |<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Main_MenuV2.png" width="950" height="350"/>|fig.1 displays the primary menu page. This page would show at the beginning of each game and would have two functional buttons: "Start" and "tutorial.".|
 | Tutorial Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Tutorial2.png" width="950" height="350"/>|fig.2 Shows the Tutorial page this page would appear at the start of each game as a button on the main menu page, this tutorial page would hold the basic gameplay instructions for cosmic Ranger”.|
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Tutorial2.png" width="950" height="350"/>|fig.2 A button on the main menu page would need to be pressed at the start of each game to access the tutorial page for Cosmic Ranger. The basic rules of the game would be in it.|
 | Main world Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Mainworld.png" width="950" height="350"/>|fig.3 Shows the main world page this page would appear when the start button has been pressed at the main menu, furthermore this page would hold two Counter display the lives counter display and the score counter display both of which would be triggered by events created by the enemy sprite(antagonist) and the hero sprite(protagonist).|
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Mainworld.png" width="950" height="350"/>|fig.3 The home page for the entire world the start button at the main menu would trigger the appearance of this page, which also contained two Counter displays. The antagonist and the hero sprites would initiate events that would cause the lives counter display and the score counter display to be activated (protagonist).|
 | Win Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Youwin.png" width="950" height="350"/>|fig.4 Shows the Win page this page would appear when the player has killed all the enemies and won the game, moreover this page would be holding two main functioning buttons the “Restart button” and the “Exit button”.|
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Youwin.png" width="950" height="350"/>|fig.4 The "Restart button" and the "Exit button" are the two primary working buttons on the "Win page," which is displayed when the player has defeated all opponents and won the game.|
 | Lose Page | | 
-|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Youlost.png" width="950" height="350"/>|fig.5 Shows the Lose page this page would appear when the player has been killed by the enemies and would result with the player losing the game, moreover this page would be holding two main functioning buttons the “Restart button” and the “Exit button”..|
+|<img src="https://github.com/JoysgitHub/CosmicRangers/blob/main/Wiki_Images/Youlost.png" width="950" height="350"/>|fig.5 This page displays the "Lose" page, which is displayed after a player dies at the hands of an enemy and results in the player losing the game. This page also has the "Restart" and "Exit" buttons.|
 <br/>
 
 ## Gameplay Sprites 
